@@ -24,7 +24,6 @@ Many Spack packages will not build with PGI, but NETCDF-Fortran and NETCDF will.
 `#!/bin/bash -i`
 
 `unset RTE_KERNELS`
-
 `module load mpich-3.3.1-pgi-19.3-24ryljg `
 `module load netcdf-4.7.0-pgi-19.3-kpr2eoe`
 `module load netcdf-fortran-4.4.5-pgi-19.3-27jvsnj `
